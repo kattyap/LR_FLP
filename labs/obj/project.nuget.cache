@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jAvWaikPjq8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ekaterina Ponomareva\\Desktop\\LR3_FLP\\LetterGeneratorApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ekaterina Ponomareva\\.nuget\\packages\\documentformat.openxml\\3.0.1\\documentformat.openxml.3.0.1.nupkg.sha512",
+    "C:\\Users\\Ekaterina Ponomareva\\.nuget\\packages\\documentformat.openxml.framework\\3.0.1\\documentformat.openxml.framework.3.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
